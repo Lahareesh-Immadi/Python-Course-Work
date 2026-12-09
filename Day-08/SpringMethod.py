@@ -78,3 +78,10 @@ print("-".join(word))
 print("\n".join(word))
 
 print("===========================")
+
+word = "python programming is very interesting and python is easy to learn"
+print(word.strip())
+print(word.count('python'))
+print(word.find('interesting'))
+print(word.replace('easy','powerful'))
+print(word.split())
