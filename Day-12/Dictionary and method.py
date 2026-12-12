@@ -19,6 +19,31 @@ print("=================================================")
 print("=================================================")
 
 #Access dictionary value through the key
-details = {'name':'lahareesh','course':'python','age':20,}
+details = {'name':'lahareesh','course':'python','age':20,'course':'python','course':'java'}
+print(details['name'])
+print(details['course'])
+#print(details['location'])KeyError: 'location'
 
 
+print("=================================================")
+
+#mutable
+#update dictionary values,and item assignment
+#While updating the dictionary values,if key is already exists,value will update,otherwise it will add new item to dictionary
+details = {'name':'lahareesh','course':'python','age':20,'course':'python','course':'java'}
+details['name'] = '$Lahareesh'
+print(details)
+details['course'] = 'SQL'
+print(details)
+#item assignment
+details['Location']='India'
+details['age'] +=1
+print(details)
+
+print("=================================================")
+
+details = {'name':'shiva','course':'python','age':20,'course':'python'}
+print(details.get('name'))
+print(details.get('course','java'))
+print(details.get('location'))
+print(details.get('location','india'))
