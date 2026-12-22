@@ -1,0 +1,30 @@
+                                                              Function
+
+Function:
+             
+          Function is a reusable block of code , It is used to  Perform a specific task.
+
+Syntax :
+            
+              Function definition  block:
+            
+              Def function name(Parameter_list)
+                
+              Return Exp/Val (Optional)
+           
+              Function calling block:
+                
+              Obj=function_name(arguments)
+          
+          The function definition block executes whenever a function call occurs.
+ 
+Advantage:
+                *It reduces code length.
+                *No need to define same logic again and again.
+                *Easy to debug.
+
+Parameter:
+               *The Variable are defined inside the function defination  block which is defined inside parameterize.
+               *The Variable are act like input to the function defination block
+Arguments:
+                The Variable are defined inside function calling  block parameterize these are input to the function calling block. 
