@@ -28,3 +28,26 @@ Parameter:
                *The Variable are act like input to the function defination block
 Arguments:
                 The Variable are defined inside function calling  block parameterize these are input to the function calling block. 
+
+Type of Function:
+=================
+1.user defined functions
+2.Built-in functions
+
+1.User defined functions:
+========================
+   *The function definition block defined by user(or) Programmer.those functions called as user defined function. 
+   *The user defined function are classified following ways based on parameter and return keyword.
+
+1.Without Parameters and Without return
+2.Without Parameter and with return
+3.With Parameters and without return
+4.With Parameters and with return
+
+Type of arguments:-
+=================
+1.Positional Arguments
+2.Keyword Arguments
+3.Default Arguments
+4.Variable Length positional arguments
+5.Variable length keyword arguments
