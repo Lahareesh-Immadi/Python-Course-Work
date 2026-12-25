@@ -51,3 +51,54 @@ Type of arguments:-
 3.Default Arguments
 4.Variable Length positional arguments
 5.Variable length keyword arguments
+
+#Type of Arguments
+#1.Positional Arguments: The arguments value will assign to parameters as the argument position order
+#
+#function definition
+def sub(x,y):
+    return x-y
+#function calling
+a,b = 10,5
+print(sub(a,b))
+print(sub(b,a))
+
+2.Keyword Arguments: The arguments are passes long with parameter names function definition block
+def sub(x,y):
+    return x-y
+#function calling
+a ,b = 10,5
+print(sub(x=a,y=b))
+print(sub(y=b,x=a))
+
+3.Default Arguments: The default arguments are defined with some default values in function definition block, those parameter values are updates with arguments whenever arguments are passed.
+Example:1.
+def addition(w,x,y=0,z=0):
+    return w+x+y+z
+a,b,c,d = 1,2,3,4 
+print(addition(a,b))
+print(addition(a,b,c))
+print(addition(a,b,c,d))    
+
+2.multiple
+def multiplication(w,x,y=1,z=1):
+    return w*x*y*z
+a,b,c,d = 1,2,3,4
+print(multiplication(a,b))
+print(multiplication(b,c))
+print(multiplication(c,d))
+
+4.Variable Length Keyword arguments
+#Finding one studdent marks percentage
+def percentage(*marks,**kwargs):
+    #print(type(args))
+    #print(args)
+    #print(type(kwargs))
+    #print(kwargs)
+    percent = sum(marks)/ len(marks)
+    kwargs['percentage']=percent
+    return kwargs
+res = percentage(89,67,87,name='shiva',batch='PFS')    
+print(res)
+
+
