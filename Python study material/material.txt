@@ -1,0 +1,1050 @@
+COMPLETE PYTHON STUDY MATERIAL
+ Beginner to Advanced | Concepts | Syntax | Examples | Interview Preparation
+
+Welcome to my Python learning notes. This document contains Python concepts, explanations, syntax, examples and important programming topics for continuous learning and interview preparation.
+
+
+
+ MODULE 1: PYTHON FUNDAMENTALS
+
+ 1. Introduction to Python
+
+What is Python?
+
+Python is a high-level, interpreted, general-purpose programming language. It is known for its simple syntax and readability.
+
+Features of Python:
+- Easy to learn and understand.
+- Interpreted language.
+- Dynamically typed.
+- Object-oriented programming support.
+- Large standard library.
+- Cross-platform support.
+
+Applications:
+- Web Development
+- Artificial Intelligence
+- Machine Learning
+- Data Science
+- Automation
+- Software Development
+
+ 2. Variables
+
+A variable is a name used to store a value.
+
+Example:
+```python
+name = "Lahareesh"
+age = 23
+salary = 25000
+```
+
+Rules:
+- Variable names cannot start with numbers.
+- Spaces are not allowed.
+- Python is case-sensitive.
+- Use meaningful names.
+
+ 3. Data Types
+
+Data types define the type of value stored in a variable.
+
+ Data Type  
+Example 
+ int : 100 
+ float : 10.5 
+ complex : 2+3j 
+ str : "Python" 
+ bool : True or False
+ list : [1, 2, 3] 
+ tuple : (1, 2, 3) 
+ set : {1, 2, 3} 
+ dict : {"name": "John"} 
+ NoneType : None 
+
+Useful functions:
+python
+type(10)
+isinstance(10, int)
+
+
+4. Type Conversion
+
+Converting one data type into another.
+
+python
+a = "100"
+b = int(a)
+
+x = 10
+y = float(x)
+
+n = 25
+s = str(n)
+
+Common conversion functions:
+- int()
+- float()
+- str()
+- bool()
+- list()
+- tuple()
+- set()
+
+5. Input and Output
+
+input() accepts user input.
+
+print() displays output.
+
+python
+name = input("Enter your name: ")
+age = int(input("Enter your age: "))
+
+print("Name:", name)
+print("Age:", age)
+
+
+
+
+MODULE 2: PYTHON OPERATORS
+
+Operators perform operations on values and variables.
+
+6. Arithmetic Operators
+
+ Operator 
+Example 
+
+ + : Addition -> 10 + 5
+ - :: Subtraction ->  10 - 5 
+ *  Multiplication ->  10 * 5 
+ / : Division ->  10 / 5 
+ // : Floor division ->  10 // 3 
+ % : Modulus ->  10 % 3 
+ ** : Exponentiation ->  2 ** 3 
+
+ 7. Comparison Operators
+
+- == Equal to
+- != Not equal to
+- > Greater than
+- < Less than
+- >= Greater than or equal to
+- <= Less than or equal to
+
+ 8. Logical Operators
+
+- and
+- or
+- not
+
+Example:
+python
+age = 22
+
+if age >= 18 and age <= 60:
+    print("Eligible")
+
+
+ 9. Assignment Operators
+
+`=`, `+=`, `-=`, `*=`, `/=`, `//=`, `%=`, `**=`
+
+10. Membership Operators
+
+- in
+- not in
+
+python
+name = "Python"
+print("P" in name)
+
+ 11. Identity Operators
+
+- is
+- is not
+
+They check whether two references point to the same object, not merely whether their values are equal.
+
+
+
+ MODULE 3: CONDITIONAL STATEMENTS
+
+12. if Statement
+
+Executes code when a condition is true.
+
+python
+age = 20
+
+if age >= 18:
+    print("Adult")
+13. if-else Statement
+
+python
+n = 10
+
+if n % 2 == 0:
+    print("Even")
+else:
+    print("Odd")
+
+
+ 14. if-elif-else Statement
+
+Used when multiple conditions need to be checked.
+
+python
+marks = 85
+
+if marks >= 90:
+    print("A Grade")
+elif marks >= 75:
+    print("B Grade")
+else:
+    print("C Grade")
+
+
+ 15. Nested if
+
+An if statement inside another if statement.
+ 16. Match-Case
+
+Python supports structural pattern matching using match and case (Python 3.10+).
+
+
+ MODULE 4: LOOPS
+
+ 17. for Loop
+
+Used to iterate over a sequence or iterable.
+
+python
+for i in range(1, 6):
+    print(i)
+
+
+18. while Loop
+
+Repeats while a condition is true.
+
+python
+i = 1
+
+while i <= 5:
+    print(i)
+    i += 1
+
+
+ 19. range()
+
+python
+range(start, stop, step)
+
+
+The stop value is excluded.
+ 20. Loop Control Statements
+
+- break – exits the loop.
+- continue – skips the current iteration.
+- pass – acts as a placeholder.
+ 21. Nested Loops
+
+A loop inside another loop.
+
+Used in:
+- Pattern programming.
+- Matrix operations.
+- Multiplication tables.
+
+22. Important Loop Programs
+
+1. Print numbers from 1 to N.
+2. Sum of natural numbers.
+3. Sum of even and odd numbers.
+4. Factorial.
+5. Fibonacci series.
+6. Prime number checking.
+7. Reverse a number.
+8. Sum of digits.
+9. Product of digits.
+10. Palindrome number.
+11. Armstrong number.
+12. Perfect number.
+13. Strong number.
+14. GCD and LCM.
+15. Multiplication table.
+
+---
+
+ MODULE 5: STRINGS
+
+23. What is a String?
+
+A string is a sequence of characters enclosed in quotes.
+
+python
+name = "Python Programming"
+
+
+Strings are immutable.
+ 24. String Indexing
+
+python
+s = "Python"
+
+print(s[0])
+print(s[-1])
+
+25. String Slicing
+python
+s = "Python"
+
+print(s[0:3])
+print(s[::-1])
+
+
+Syntax: `string[start:stop:step]`
+ 26. Important String Methods
+
+| Method | Purpose |
+
+| upper() | Uppercase |
+| lower() | Lowercase |
+| title() | Title case |
+| capitalize() | Capitalize first character |
+| strip() | Remove surrounding whitespace |
+| replace() | Replace text |
+| find() | Find substring |
+| count() | Count occurrences |
+| split() | Split into a list |
+| join() | Join strings |
+| isalpha() | Check alphabetic characters |
+| isdigit() | Check digits |
+| isalnum() | Check letters and digits |
+| isupper() | Check uppercase |
+| islower() | Check lowercase |
+
+## 27. Important String Programs
+
+- Reverse a string.
+- Check palindrome.
+- Count vowels and consonants.
+- Count uppercase and lowercase.
+- Count words without split().
+- Remove duplicate characters.
+- Find character frequency.
+- Find the longest word.
+- Check anagrams.
+- Find duplicate characters.
+
+---
+
+# MODULE 6: LISTS
+
+## 28. What is a List?
+
+A list is an ordered, mutable collection that allows duplicate elements.
+
+```python
+numbers = [10, 20, 30, 40]
+```
+
+## 29. List Operations
+
+```python
+numbers[0]
+numbers[1:3]
+numbers.append(50)
+numbers.insert(1, 15)
+numbers.extend([60, 70])
+numbers.remove(20)
+numbers.pop()
+numbers.reverse()
+numbers.sort()
+```
+
+## 30. Important List Methods
+
+- append()
+- extend()
+- insert()
+- remove()
+- pop()
+- clear()
+- index()
+- count()
+- sort()
+- reverse()
+- copy()
+
+## 31. List Comprehension
+
+A short way to create lists.
+
+```python
+squares = [i * i for i in range(1, 6)]
+print(squares)
+```
+
+## 32. Important List Programs
+
+- Sum of list elements.
+- Find largest and smallest without max() and min().
+- Count even and odd numbers.
+- Reverse a list.
+- Remove duplicates.
+- Find second-largest number.
+- Merge two lists.
+- Find common elements.
+- Sort without using sort().
+- Find missing numbers.
+
+---
+
+# MODULE 7: TUPLES
+
+## 33. What is a Tuple?
+
+A tuple is an ordered and immutable collection.
+
+```python
+values = (10, 20, 30)
+```
+
+## 34. Tuple Operations
+
+- Indexing
+- Slicing
+- Concatenation
+- Repetition
+- Membership
+- Iteration
+
+## 35. Tuple Methods
+
+- count()
+- index()
+
+## 36. Important Concepts
+
+- Tuple packing.
+- Tuple unpacking.
+- Single-element tuple.
+- Nested tuples.
+- Conversion between list and tuple.
+
+Example:
+```python
+a = (10, 20, 30)
+x, y, z = a
+
+print(x, y, z)
+```
+
+---
+
+# MODULE 8: SETS
+
+## 37. What is a Set?
+
+A set is an unordered collection of unique elements.
+
+```python
+numbers = {10, 20, 30, 40}
+```
+
+Sets do not support indexing.
+
+## 38. Set Methods
+
+| Method | Purpose |
+|---|---|
+| add() | Add an element |
+| update() | Add multiple elements |
+| remove() | Remove an element; error if missing |
+| discard() | Remove an element; no error if missing |
+| pop() | Remove an arbitrary element |
+| clear() | Remove all elements |
+| copy() | Copy a set |
+| union() | Combine sets |
+| intersection() | Common elements |
+| difference() | Elements only in first set |
+| symmetric_difference() | Elements in either set, but not both |
+| intersection_update() | Update with common elements |
+| difference_update() | Remove common elements |
+| symmetric_difference_update() | Update with non-common elements |
+| issubset() | Check subset |
+| issuperset() | Check superset |
+| isdisjoint() | Check no common elements |
+
+## 39. Set Operators
+
+- `|` Union
+- `&` Intersection
+- `-` Difference
+- `^` Symmetric difference
+- `<=` Subset
+- `>=` Superset
+
+---
+
+# MODULE 9: DICTIONARIES
+
+## 40. What is a Dictionary?
+
+A dictionary stores data in key-value pairs.
+
+```python
+student = {
+    "name": "Lahareesh",
+    "course": "Python",
+    "age": 23
+}
+```
+
+## 41. Dictionary Operations
+
+```python
+student["name"]
+student["age"] = 24
+student["city"] = "Hyderabad"
+```
+
+## 42. Dictionary Methods
+
+- get()
+- keys()
+- values()
+- items()
+- update()
+- pop()
+- popitem()
+- setdefault()
+- copy()
+- clear()
+- fromkeys()
+
+## 43. Dictionary Iteration
+
+```python
+for key, value in student.items():
+    print(key, value)
+```
+
+## 44. Dictionary Comprehension
+
+```python
+squares = {i: i*i for i in range(1, 6)}
+```
+
+---
+
+# MODULE 10: FUNCTIONS
+
+## 45. What is a Function?
+
+A function is a reusable block of code designed to perform a particular task.
+
+```python
+def greet():
+    print("Welcome to Python")
+
+greet()
+```
+
+## 46. Types of Functions
+
+- Built-in functions.
+- User-defined functions.
+- Anonymous (lambda) functions.
+- Recursive functions.
+- Generator functions.
+
+## 47. Function Arguments
+
+- Positional arguments.
+- Keyword arguments.
+- Default arguments.
+- Variable-length arguments (*args).
+- Keyword variable-length arguments (**kwargs).
+
+Example:
+```python
+def add(a, b):
+    return a + b
+
+print(add(10, 20))
+```
+
+## 48. Return Statement
+
+Returns a value from a function.
+
+## 49. Lambda Function
+
+```python
+square = lambda x: x * x
+print(square(5))
+```
+
+## 50. Recursion
+
+A function calling itself.
+
+Important examples:
+- Factorial.
+- Fibonacci.
+- Sum of digits.
+
+## 51. Scope of Variables
+
+- Local variables.
+- Global variables.
+- nonlocal keyword.
+
+---
+
+# MODULE 11: OBJECT-ORIENTED PROGRAMMING
+
+## 52. What is OOP?
+
+Object-Oriented Programming organizes programs using classes and objects.
+
+## 53. Class and Object
+
+```python
+class Student:
+    def display(self):
+        print("Python Student")
+
+s1 = Student()
+s1.display()
+```
+
+## 54. Constructor
+
+`__init__()` initializes an object's attributes.
+
+## 55. Four Main OOP Principles
+
+1. Encapsulation – bundling data and methods.
+2. Inheritance – deriving a class from another class.
+3. Polymorphism – using a common interface for different behaviors.
+4. Abstraction – exposing essential features while hiding implementation details.
+
+## 56. Additional OOP Concepts
+
+- self
+- super()
+- Method overriding.
+- Method overloading concepts.
+- Instance variables.
+- Class variables.
+- Instance methods.
+- Class methods.
+- Static methods.
+- Abstract classes.
+- Multiple inheritance.
+- MRO (Method Resolution Order).
+- Properties and decorators.
+
+---
+
+# MODULE 12: EXCEPTION HANDLING
+
+## 57. What is Exception Handling?
+
+Exception handling manages runtime errors so a program can respond safely.
+
+## 58. Keywords
+
+- try
+- except
+- else
+- finally
+- raise
+
+Example:
+```python
+try:
+    a = int(input("Enter a number: "))
+    print(10 / a)
+
+except ZeroDivisionError:
+    print("Cannot divide by zero")
+
+except ValueError:
+    print("Enter a valid integer")
+
+finally:
+    print("Program completed")
+```
+
+## 59. Common Exceptions
+
+- ValueError
+- TypeError
+- NameError
+- IndexError
+- KeyError
+- ZeroDivisionError
+- AttributeError
+- FileNotFoundError
+- ImportError
+
+---
+
+# MODULE 13: FILE HANDLING
+
+## 60. What is File Handling?
+
+File handling allows programs to create, read, write and manage files.
+
+## 61. File Modes
+
+| Mode | Purpose |
+|---|---|
+| r | Read |
+| w | Write and overwrite |
+| a | Append |
+| x | Create exclusively |
+| rb | Read binary |
+| wb | Write binary |
+
+## 62. Important File Methods
+
+- open()
+- read()
+- readline()
+- readlines()
+- write()
+- writelines()
+- close()
+
+## 63. Using with Statement
+
+```python
+with open("sample.txt", "w") as file:
+    file.write("Learning Python")
+```
+
+The file is automatically closed after the block.
+
+---
+
+# MODULE 14: MODULES AND PACKAGES
+
+## 64. What is a Module?
+
+A module is a Python file containing reusable code.
+
+## 65. What is a Package?
+
+A package organizes related Python modules.
+
+## 66. Importing Modules
+
+```python
+import math
+from math import sqrt
+import random
+import datetime
+```
+
+Important standard library modules:
+- math
+- random
+- datetime
+- os
+- sys
+- json
+- re
+- collections
+- pathlib
+- itertools
+- functools
+
+---
+
+# MODULE 15: ADVANCED PYTHON
+
+## 67. Iterators and Iterables
+
+- Iterable: An object that can be iterated over.
+- Iterator: An object that produces values one at a time.
+
+Important functions:
+- iter()
+- next()
+
+## 68. Generators
+
+Functions that use `yield` to produce values lazily.
+
+## 69. Decorators
+
+Functions that modify or extend another function's behavior.
+
+## 70. Comprehensions
+
+- List comprehension.
+- Set comprehension.
+- Dictionary comprehension.
+- Generator expression.
+
+## 71. Regular Expressions
+
+The `re` module helps search and match text patterns.
+
+Important functions:
+- search()
+- match()
+- findall()
+- sub()
+- split()
+
+## 72. Context Managers
+
+Manage resources using `with` statements.
+
+## 73. Additional Advanced Concepts
+
+- Shallow copy and deep copy.
+- Mutable and immutable objects.
+- Garbage collection.
+- Memory management.
+- Closures.
+- Map, filter and reduce.
+- Type hints.
+- Dataclasses.
+- Enums.
+- Unpacking.
+- Walrus operator.
+- Async and await.
+- Multithreading.
+- Multiprocessing.
+
+---
+
+# MODULE 16: DATABASE AND PYTHON
+
+## 74. Database Connectivity
+
+Python can communicate with databases such as MySQL and SQLite.
+
+Important topics:
+- Database connection.
+- Creating tables.
+- INSERT.
+- SELECT.
+- UPDATE.
+- DELETE.
+- Commit and rollback.
+- Parameterized queries.
+- Cursor operations.
+- Connection closing.
+
+Common libraries:
+- sqlite3
+- mysql-connector-python
+- SQLAlchemy
+
+---
+
+# MODULE 17: PYTHON TOOLS AND DEVELOPMENT
+
+## 75. Development Tools
+
+- Python IDLE.
+- Visual Studio Code.
+- PyCharm.
+- Jupyter Notebook.
+- Git.
+- GitHub.
+
+## 76. Virtual Environments
+
+Virtual environments isolate project dependencies.
+
+Commands:
+```bash
+python -m venv .venv
+```
+
+Windows PowerShell activation:
+```powershell
+.venv\Scripts\Activate.ps1
+```
+
+Install packages:
+```bash
+python -m pip install package_name
+```
+
+Save dependencies:
+```bash
+python -m pip freeze > requirements.txt
+```
+
+## 77. Testing and Debugging
+
+- print debugging.
+- Breakpoints.
+- Assertions.
+- unittest.
+- pytest.
+- Logging.
+- Code testing.
+- Error debugging.
+
+---
+
+# MODULE 18: PYTHON LIBRARIES AND FRAMEWORKS
+
+## 78. Important Libraries
+
+| Library | Purpose |
+|---|---|
+| NumPy | Numerical computing |
+| Pandas | Data analysis |
+| Matplotlib | Data visualization |
+| Seaborn | Statistical visualization |
+| Requests | HTTP requests |
+| BeautifulSoup | HTML parsing |
+| OpenCV | Image processing |
+| Scikit-learn | Machine learning |
+
+## 79. Python Web Frameworks
+
+- Django.
+- Flask.
+- FastAPI.
+
+## 80. AI and Machine Learning
+
+- NumPy.
+- Pandas.
+- Scikit-learn.
+- TensorFlow.
+- PyTorch.
+- Natural Language Processing.
+- Deep Learning fundamentals.
+
+---
+
+ MODULE 19: CODING PRACTICE ROADMAP
+
+ Beginner Level
+
+1. Print Hello World.
+2. Add two numbers.
+3. Swap two variables.
+4. Check even or odd.
+5. Find the largest of three numbers.
+6. Check positive or negative.
+7. Calculate simple interest.
+8. Convert Celsius to Fahrenheit.
+
+ Loop Practice
+
+1. Print 1 to N.
+2. Sum of natural numbers.
+3. Factorial.
+4. Fibonacci series.
+5. Prime number.
+6. Reverse a number.
+7. Sum of digits.
+8. Armstrong number.
+9. Palindrome number.
+10. GCD and LCM.
+
+ String Practice
+
+1. Reverse a string.
+2. Check palindrome.
+3. Count vowels.
+4. Count consonants.
+5. Count words without split().
+6. Remove duplicates.
+7. Find character frequency.
+8. Find longest word.
+9. Check anagram.
+10. Find duplicate characters.
+
+ List Practice
+
+1. Find sum of elements.
+2. Find largest and smallest without built-in functions.
+3. Count even and odd elements.
+4. Reverse a list.
+5. Remove duplicates.
+6. Find second-largest element.
+7. Merge two lists.
+8. Find common elements.
+9. Sort without sort().
+10. Find missing elements.
+
+ Function Practice
+
+1. Addition using functions.
+2. Prime checking using functions.
+3. Factorial using functions.
+4. Fibonacci using functions.
+5. Palindrome using functions.
+6. Recursive factorial.
+7. Lambda expressions.
+8. Functions using *args and **kwargs.
+
+---
+
+MODULE 20: INTERVIEW PREPARATION
+
+Important Python interview questions:
+
+1. What is Python?
+2. Why is Python interpreted?
+3. What is dynamic typing?
+4. Difference between list and tuple?
+5. Difference between set and dictionary?
+6. What is mutability?
+7. What is slicing?
+8. Difference between == and is?
+9. Difference between break and continue?
+10. What is a function?
+11. What are *args and **kwargs?
+12. What is lambda?
+13. What is recursion?
+14. What is a decorator?
+15. What is a generator?
+16. What is exception handling?
+17. What is OOP?
+18. Explain inheritance.
+19. What is a constructor?
+20. What is the difference between shallow copy and deep copy?
+21. What is PEP 8?
+22. What is a virtual environment?
+23. What is a module?
+24. What is a package?
+25. What is list comprehension?
+
+
+
+MY PYTHON LEARNING GOAL
+
+My learning approach:
+
+1. Understand the concept.
+2. Learn the syntax.
+3. Practice simple examples.
+4. Solve coding problems.
+5. Debug mistakes.
+6. Revise previous topics.
+7. Build real-world projects.
+8. Prepare for technical interviews.
+
+Learning Philosophy: Understand the logic first, write the code next, and practice consistently.
+
+Learning Python one concept at a time!
