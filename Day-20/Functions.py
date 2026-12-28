@@ -97,3 +97,19 @@ def prime_checker(num):
             return "Not Prime"
     return "Prime"
 print(prime_checker(11))
+
+print("================================")
+def addition2(x:int,y:int)->int:
+    c=x+y
+    return c
+n1,n2 = map(int,input().split())
+res = addition2(n1,n2)
+print(res)
+print("================================")
+def addition3(x:int,y:int,z:int)->int:
+    c = x+y+z
+    return c
+n1,n2,n3 = map(int,input().split())
+res = addition3(n1,n2,n3)
+print(res)
+print("================================")

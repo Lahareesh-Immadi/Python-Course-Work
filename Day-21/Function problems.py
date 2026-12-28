@@ -63,3 +63,42 @@ def percentage (*marks, **kwargs):
     return kwargs
 res = percentage(89,67,87,name='ganesh',batch='PFS')
 print(res)
+
+print("=========================")
+
+def counter(a):
+    print("Before operation:",id(a))
+    a.append(100)
+    print("After operation:",id(x))
+x=[1,2,3]
+print("Outside function:",id(x))
+counter(x)
+print("Outer after function execution:",id(x))
+print(x)
+
+print("=========================")
+#pass by value
+def counter(a):
+    print("Before operation:",id(a))
+    a = a + 1
+    print("After operation:",id(a))
+    return a
+x = 10
+print("Outside function:",id(x))
+res = counter(x)
+print("Outside after function execution:",id(x))
+print(x)
+print(res)
+
+print("=========================")
+def counter(a):
+    print("Before operation:",id(a))
+    a.append(100)
+    print("After operation:",id(a))
+    return a
+x = [1,2,3]
+print("Outer function:",id(x))
+counter(x)
+print("Outside after function execution:",id(x))
+print(x)
+
