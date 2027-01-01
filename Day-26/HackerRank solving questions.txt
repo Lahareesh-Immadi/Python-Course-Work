@@ -1,0 +1,174 @@
+Check Tutorial tab to know how to to solve.
+
+Here is a sample line of code that can be executed in Python:
+
+1.print("Hello, World!")
+You can just as easily store a string as a variable and then print it to stdout:
+
+my_string = "Hello, World!"
+print(my_string)
+The above code will print Hello, World! on your screen. Try it yourself in the editor below!
+
+Input Format
+
+You do not need to read any input in this challenge.
+
+Output Format
+
+Print Hello, World! to stdout.
+
+Sample Output 0
+
+Hello, World!
+Language
+Python 3
+More
+1
+print("Hello, World!")
+Line: 1 Col: 21
+
+Test against custom input
+Congratulations!
+
+You have passed the sample test cases. Click the submit button to run your code against all the test cases.
+
+
+Sample Test case 0
+Your Output (stdout)
+Hello, World!
+Expected Output
+Hello, World!
+
+
+A:print("Hello, World!")
+
+2.Let's learn about list comprehensions! You are given three integers  and  representing the dimensions of a cuboid along with an integer . Print a list of all possible coordinates given by  on a 3D grid where the sum of  is not equal to . Here, . Please use list comprehensions rather than multiple loops, as a learning exercise.
+
+Example
+
+
+
+
+All permutations of  are:
+.
+
+Print an array of the elements that do not sum to .
+
+
+Input Format
+
+Four integers  and , each on a separate line.
+
+Constraints
+
+Print the list in lexicographic increasing order.
+
+Sample Input 0
+
+1
+1
+1
+2
+Sample Output 0
+
+[[0, 0, 0], [0, 0, 1], [0, 1, 0], [1, 0, 0], [1, 1, 1]]
+Explanation 0
+
+Each variable  and  will have values of  or . All permutations of lists in the form .
+Remove all arrays that sum to  to leave only the valid permutations.
+
+Sample Input 1
+
+2
+2
+2
+2
+Sample Output 1
+
+[[0, 0, 0], [0, 0, 1], [0, 1, 0], [0, 1, 2], [0, 2, 1], [0, 2, 2], [1, 0, 0], [1, 0, 2], [1, 1, 1], [1, 1, 2], [1, 2, 0], [1, 2, 1], [1, 2, 
+
+A:f __name__ == '__main__':
+    x = int(input())
+    y = int(input())
+    z = int(input())
+    n = int(input()) 
+    
+    l=[]
+    for i in range(x+1):
+        for j in range(y+1):
+            for k in range(z+1):
+                if(i+j+k)!= n:
+                    l.append([i,j,k])
+    print(l)             
+3.You are given a string and your task is to swap cases. In other words, convert all lowercase letters to uppercase letters and vice versa.
+
+For Example:
+
+Www.HackerRank.com → wWW.hACKERrANK.COM
+Pythonist 2 → pYTHONIST 2  
+Function Description
+
+Complete the swap_case function in the editor below.
+
+swap_case has the following parameters:
+
+string s: the string to modify
+Returns
+
+string: the modified string
+Input Format
+
+A single line containing a string .
+
+Constraints
+
+
+Sample Input 0
+
+HackerRank.com presents "Pythonist 2".
+Sample Output 0
+
+hACKERrANK.COM PRESENTS "pYTHONIST 2".
+Language
+Python 3
+More
+1234567891011
+def swap_case(s):
+    s2 = ""
+    for ch in s:
+        if ch.isupper():
+          s2 = s2+ch.lower()
+        elif ch.islower():
+          s2 = s2+ch.upper()  
+        else:
+          s2 = s2+ch
+    return s2    
+
+Line: 1 Col: 1
+
+Test against custom input
+Congratulations!
+
+You have passed the sample test cases. Click the submit button to run your code against all the test cases.
+
+
+Sample Test case 0
+Input (stdin)
+HackerRank.com presents "Pythonist 2".
+Your Output (stdout)
+hACKERrANK.COM PRESENTS "pYTHONIST 2".
+Expected Output
+hACKERrANK.COM PRESENTS "pYTHONIST 2".
+
+A:def swap_case(s):
+    s2 = ""
+    for ch in s:
+        if ch.isupper():
+          s2 = s2+ch.lower()
+        elif ch.islower():
+          s2 = s2+ch.upper()  
+        else:
+          s2 = s2+ch
+    return s2    
+if __name__ == '__main__':
+
