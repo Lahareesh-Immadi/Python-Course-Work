@@ -1,0 +1,6 @@
+def div(x:int,y:int)->float|str:
+    if y!=0:
+        return x/y
+    else:
+      return "zero division not possible"
+        

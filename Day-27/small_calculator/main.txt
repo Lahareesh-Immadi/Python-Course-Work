@@ -1,0 +1,48 @@
+# importing required modules
+#import module ayntax: import module_name
+
+#importing module
+import addition
+
+#importing function from module
+#syntax:from module_name import func_name
+import subtraction
+from subtraction import sub
+
+#importing module
+import multiplication
+from multiplication import mul
+
+import division
+from division import div
+
+#main block
+if __name__ == "__main__":
+    #main code
+    print("Welcome to small calculator")
+    while True:
+        print("Select Operation: \n1.addition \n2.substraction "\
+                    "\n 3.multiplication \n 4.Division \n 5.Exit")
+        choice = int(input("Enter the operation:"))
+        if choice == 1:
+            a,b = map(int,input("Enter the two number seperated with space:").split())
+            res = addition.add(x=a,y=b)
+            print(res)
+        elif choice == 2:
+                a,b = map(int,input("Enter the two number seperated with space:").split())
+                res = subtraction.sub(x=a,y=b)
+                print(res)
+        elif choice == 3:
+                    a,b = map(int,input("Enter the two number seperated with space:").split())
+                    res = multiplication.mul(x=a,y=b)
+                    print(res)
+        elif choice == 4:
+                        a,b = map(int,input("Enter the two number seperated with space:").split())
+                        res = division.div(x=a,y=b)
+                        print(res)
+        elif choice == 5:
+                print("Bye bye buddy")        
+                break
+        else:
+                print("Invalid Choice,select in between 1-5")
+    
